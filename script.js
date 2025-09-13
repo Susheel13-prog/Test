@@ -6,7 +6,7 @@ let moves = 0;
 let timer;
 let time = 0;
 
-// Load sound effects (assuming the files are in WAV format)
+// Load stybound effects (assuming the files are in WAV format)
 const sounds = {
   flip: new Audio("sounds/flip.wav"),
   match: new Audio("sounds/match.wav"),
